@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://philosophy.wecn.org/sitemap.xml
+Sitemap: https://philosophy.wecn.org/sitemap-en.xml
